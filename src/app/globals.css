@@ -201,3 +201,34 @@ h3 {
 .empty-conatiner span {
   padding: 15px;
 }
+
+
+/* product */
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+/* Default: 4 per row */
+.product-card-wrapper {
+  flex: 1 1 calc(25% - 10px);
+  min-width: 150px;
+}
+
+/* Tablet: 2 per row */
+@media (max-width: 1024px) {
+  .product-card-wrapper {
+    flex: 1 1 calc(50% - 10px);
+    padding: 8px;
+  }
+}
+
+/* Mobile: 1 per row */
+@media (max-width: 600px) {
+  .product-card-wrapper {
+    flex: 1 1 100%;
+  }
+}
